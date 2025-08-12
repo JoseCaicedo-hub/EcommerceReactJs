@@ -1,0 +1,62 @@
+.auth-container {
+  max-width: 420px; /* más ancho */
+  margin: 80px auto;
+  padding: 60px; /* más espacio interno */
+  background: #fff8f0; /* fondo cálido, crema */
+  border-radius: 16px; /* esquinas más suaves */
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15); /* sombra más difusa */
+  text-align: center;
+  border: 1px solid #f0e2d0; /* borde suave */
+}
+
+.auth-container h2 {
+  margin-bottom: 25px;
+  color: #5c4636; /* marrón suave */
+  font-family: "Segoe UI", sans-serif;
+}
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth-container input {
+  padding: 12px;
+  border: 1px solid #d8c3a5; /* beige suave */
+  border-radius: 10px;
+  font-size: 1rem;
+  background-color: #fff;
+}
+
+.auth-container button {
+  background-color: #d4a373; /* marrón claro */
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.auth-container button:hover {
+  background-color: #b07d54;
+}
+
+.toggle {
+  margin-top: 12px;
+  color: #8b5e3c; /* tono café suave */
+  cursor: pointer;
+}
+
+.toggle:hover {
+  text-decoration: underline;
+}
+
+.message {
+  margin-top: 18px;
+  font-size: 0.95rem;
+  color: #6f4f28; /* café intermedio */
+}
